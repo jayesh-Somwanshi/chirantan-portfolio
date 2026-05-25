@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Chirantan safety portfolio favicon">
+  <rect width="64" height="64" rx="14" fill="#16211f"/>
+  <path d="M9 42h46" fill="none" stroke="#f5a524" stroke-width="8" stroke-linecap="round"/>
+  <path d="M13 22h38" fill="none" stroke="#0f766e" stroke-width="8" stroke-linecap="round"/>
+  <text
+    x="32"
+    y="41"
+    fill="#f7f8f3"
+    font-family="Inter, Arial, sans-serif"
+    font-size="25"
+    font-weight="900"
+    text-anchor="middle"
+  >CS</text>
+</svg>
